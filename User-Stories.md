@@ -6,6 +6,12 @@
      -   As an authenticated user, I want quick access to a button that opens the User Menu
      -   As an authenticated user, I want quick access to a button that takes me to my orders
 
+-   ## Feature: Application Footer
+    -   As a site visitor or authenticated user, I want to see the logo in the bottom left page in the footer
+    -   As a site visitor or authenticated user, I want to see 'About' button
+    -   As a site visitor or authenticated user, I want to see 'Github' button
+    -   As a site visitor or authenticated user, I want to see 'Contact Us' button
+
 -    ## Feature: Log In
      -   As a site visitor, I want to be able to sign in from any page.
      -   As an authenticated user, I want to refresh any page I'm on and stay signed in.
