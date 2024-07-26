@@ -19,6 +19,13 @@
 - Users should be able to update reviews they created
 - Users should be able to delete reviews they created
 
+## Addresses
+
+- Users should be able to view all addresses
+- Users should be able to create a new address
+- Users should be able to edit the addresses
+- Users should be able to delete the addresses
+
 ## Wishlist
 
 - Users should be able to view all their wishlist products
