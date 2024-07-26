@@ -1,10 +1,10 @@
-![user's products page light mode](https://github.com/user-attachments/assets/6e1a661a-c190-445d-aa5c-7a5c4e836fa8)
-![User Addresses Light Mode](https://github.com/user-attachments/assets/45e06ffa-8537-4757-9335-c725314dfba7)
-![Sign up Page Light Mode](https://github.com/user-attachments/assets/8afb388f-b1db-42c8-bb17-150de89377bc)
-![Product Page Light Mode](https://github.com/user-attachments/assets/f21809d7-a8aa-4d2c-a272-cbdc824dfda5)
-![New Address Modal Light](https://github.com/user-attachments/assets/4c26ddbe-25d2-4ea5-a133-07e0f13fdbca)
-![Light Mode Login Page](https://github.com/user-attachments/assets/32e041f9-917b-4e5b-b761-d9a2d6fb4abe)
-![Light Mode Landing Page](https://github.com/user-attachments/assets/d46a9362-99ba-4bb7-b59b-29b06687cf89)
-![Favorites Page Light Mode](https://github.com/user-attachments/assets/0d20a6b0-b56c-4162-a131-879f1d1823b8)
-![All Products Light Mode](https://github.com/user-attachments/assets/b84e7abc-c48b-4dbb-a516-d739084b184d)
-<img width="758" alt="Product details Page light mode" src="https://github.com/user-attachments/assets/654edbcd-18ef-4f3d-bef1-09f9f5cd3a65">
+
+![Light Mode Landing Page](https://github.com/user-attachments/assets/c902846e-61b8-4538-814c-9187ad82e14b)
+![All Products Light Mode](https://github.com/user-attachments/assets/7493ab83-3190-466b-a969-3fc43d4b7c3b)
+<img width="758" alt="Product details Page light mode" src="https://github.com/user-attachments/assets/d7743006-bbfa-4666-b5bc-a882fafe49a0">
+![Light Mode Login Page](https://github.com/user-attachments/assets/23407b06-dba0-424f-8593-32c638075584)
+![Sign up Page Light Mode](https://github.com/user-attachments/assets/e61bae73-40dd-4ee7-ba5f-bc1e38d73e69)
+![Favorites Page Light Mode](https://github.com/user-attachments/assets/8653150e-85fb-4acf-89b8-3ac7b2641d4d)
+![user's products page light mode](https://github.com/user-attachments/assets/dcc4f615-5499-4d64-b855-aaf1eb7cb749)
+![User Addresses Light Mode](https://github.com/user-attachments/assets/81651fdf-6fae-4df5-8186-9687ae8c63d7)
+![New Address Modal Light](https://github.com/user-attachments/assets/f0d2a49e-d9ca-429b-ad05-45203df6aa3d)
