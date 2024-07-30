@@ -53,28 +53,28 @@
 -   ## Feature: Delete Product
     -   As an authenticated AND authorized user, I want to be able to delete the listing of the product
 
--   # Feature: Review a Product
+-   ## Feature: Review a Product
     -   As a site visitor, I want to see a login or sign up button to leave a review
     -   As an authenticated user, I want to see a modal to include inputs for star rating and review text
-    -   I want to see any errors under the corrosponding field
+    -   I want to see any errors under the corresponding field
 
--   # Feature: Update Review
+-   ## Feature: Update Review
     -   As an authenticated AND authorized user, I want to see a modal with populated inputs with existing data for star rating and review text
-    -   I want to see any errors under the corrosponding field
+    -   I want to see any errors under the corresponding field
 
--   # Feature: Delete Review
+-   ## Feature: Delete Review
     -   As an authenticated AND authorized user, I want to be able to delete a review
 
--   # Feature: Address List
+-   ## Feature: Address List
     - As an authenticated user, I want to see list of addresses that I have added before.
 
 -   ## Feature: Create Address
     -   As an authenticated user, I want to see a form to fill out inputs for my address which include: street, city, state, postal code and country
-    -   I want to see any errors under the corrosponding field
+    -   I want to see any errors under the corresponding field
 
 -   ## Feature: Update Address
     -   As an authenticated AND authorized user, I want to see a form with populated inputs with existing data
-    -   I want to see any errors under the corrosponding field
+    -   I want to see any errors under the corresponding field
 
 -   ## Feature: Delete Address
     -   As an authenticated and authorized user, I want to be able to delete an address
