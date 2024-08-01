@@ -92,7 +92,7 @@
 - description: Retrieves a list of products in a specific category
 
 ## Products Management
-### Get Products
+### Get All Products
 - endpoint: `/api/products`
 - method: `GET`
 - body: `False`
@@ -100,7 +100,7 @@
 - authorization: `False`
 - description: Retrieves all products
 
-### Get Product
+### Get Product Details
 - endpoint: `/api/products/<int:product_id>`
 - method: `GET`
 - body: `False`
